@@ -1,0 +1,64 @@
+{
+  "name": "headless-storefront-switchboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One storefront UI, two interchangeable commerce backends. A provider-neutral commerce contract with Zod-validated adapters, MSW fixtures and a Playwright suite that runs the same shopping flow against both.",
+  "license": "MIT",
+  "author": {
+    "name": "Afshin Haghighatnia",
+    "email": "afshin.hagigat@gmail.com",
+    "url": "https://afshin.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afshinhaghighat/headless-storefront-switchboard.git"
+  },
+  "homepage": "https://afshinhaghighat.github.io/headless-storefront-switchboard/",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "serve out -l 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "msw:init": "msw init public --save",
+    "test:all": "npm run typecheck && npm test && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "msw": "^3.0.8",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "serve": "^14.2.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  },
+  "keywords": [
+    "headless-commerce",
+    "storefront",
+    "nextjs",
+    "zod",
+    "msw",
+    "playwright",
+    "adapter-pattern",
+    "contract-testing",
+    "typescript",
+    "case-study"
+  ]
+}
