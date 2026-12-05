@@ -1,20 +1,20 @@
 /** Demo-only colors for option values, used by swatches and artwork. */
 export const swatch: Record<string, string> = {
   "Sea Glass": "#8fc1b5",
-  Ember: "#d4572a",
-  Chalk: "#efe9dc",
+  Ember: "#c2283b",
+  Chalk: "#f1f1ee",
   Moss: "#6b7d45",
   Navy: "#2b3c5a",
-  Rust: "#b5532c",
+  Rust: "#9f2f45",
   Olive: "#6f6a3a",
-  Sand: "#d9c39a",
-  Speckle: "#e9e1d0",
+  Sand: "#cfcac3",
+  Speckle: "#ecebe8",
   Slate: "#5b6670",
-  Natural: "#e3d8c3",
+  Natural: "#e4e4e2",
   Indigo: "#34407a",
-  Dot: "#c49a6c",
-  Grid: "#a9805a",
-  Lined: "#8e6a4b",
+  Dot: "#e879a9",
+  Grid: "#6b7280",
+  Lined: "#3f3f8f",
 };
 
 export const defaultArtworkColor: Record<string, string> = {
@@ -30,5 +30,5 @@ export function colorFor(options: Record<string, string> | undefined, artwork: s
   if (options) {
     for (const value of Object.values(options)) if (swatch[value]) return swatch[value];
   }
-  return defaultArtworkColor[artwork] ?? "#c3913f";
+  return defaultArtworkColor[artwork] ?? "#db2777";
 }

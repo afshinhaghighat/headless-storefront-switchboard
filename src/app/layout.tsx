@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     "One storefront UI, two interchangeable commerce backends. A provider-neutral commerce contract with Zod-validated adapters, MSW fixtures and Playwright tests.",
   authors: [{ name: "Afshin Haghighatnia", url: "https://afshin.dev" }],
   icons: {
-    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c3913f'/%3E%3Cpath d='M6 19c3-4 6-4 10 0s7 4 10 0' stroke='%232e1d14' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23db2777'/%3E%3Cpath d='M6 19c3-4 6-4 10 0s7 4 10 0' stroke='%23ffffff' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E",
   },
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f3ead7" },
-    { media: "(prefers-color-scheme: dark)", color: "#1b130e" },
+    { media: "(prefers-color-scheme: light)", color: "#111111" },
+    { media: "(prefers-color-scheme: dark)", color: "#111111" },
   ],
 };
 
