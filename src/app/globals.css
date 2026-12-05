@@ -24,8 +24,8 @@
   --danger-soft: #fee2e2;
   --shadow: 0 1px 0 rgba(17, 17, 17, 0.04), 0 10px 30px -12px rgba(17, 17, 17, 0.18);
   --radius: 16px;
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   color-scheme: light;
 }
@@ -84,7 +84,7 @@ h3 {
   font-weight: 700;
   line-height: 1.15;
   margin: 0 0 0.5em;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 h1 {
   font-size: clamp(2rem, 4.4vw, 3.4rem);
