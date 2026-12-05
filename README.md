@@ -9,7 +9,7 @@
 
 **[Live demo →](https://afshinhaghighat.github.io/headless-storefront-switchboard/)** · [How it works](https://afshinhaghighat.github.io/headless-storefront-switchboard/how-it-works/) · [Case study](docs/case-study.md) · [Contract reference](docs/contract.md)
 
-![The Tidewater Supply Co. storefront with the Ledger backend plugged in](docs/images/storefront-hero-v1.png)
+![The Tidewater Supply Co. storefront with the Ledger backend plugged in](docs/images/storefront-hero-v2.png)
 
 ## What it's for
 
@@ -34,12 +34,12 @@ This repo is a worked example of the alternative, small enough to read in an aft
 
 <table>
   <tr>
-    <td><img src="docs/images/product-variants-v1.png" alt="Product page with a color that is made in one size only" /></td>
-    <td><img src="docs/images/stock-conflict-v1.png" alt="A retryable stock conflict on the Parcel backend" /></td>
+    <td><img src="docs/images/product-variants-v2.png" alt="Product page with a color that is made in one size only" /></td>
+    <td><img src="docs/images/stock-conflict-v2.png" alt="A retryable stock conflict on the Parcel backend" /></td>
   </tr>
   <tr>
-    <td><img src="docs/images/wire-tap-v1.png" alt="The wire tap comparing Parcel's raw cart with the normalized cart, in dark mode" /></td>
-    <td><img src="docs/images/translation-lab-v1.png" alt="The translation lab showing Ledger and Parcel payloads and the identical normalized variant" /></td>
+    <td><img src="docs/images/wire-tap-v2.png" alt="The wire tap comparing Parcel's raw cart with the normalized cart, in dark mode" /></td>
+    <td><img src="docs/images/translation-lab-v2.png" alt="The translation lab showing Ledger and Parcel payloads and the identical normalized variant" /></td>
   </tr>
 </table>
 

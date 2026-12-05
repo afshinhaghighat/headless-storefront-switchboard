@@ -40,7 +40,7 @@ The shop, both platforms and all data are fictional; the patterns and the code a
 - The [How it works](https://afshinhaghighat.github.io/headless-storefront-switchboard/how-it-works/) page shows raw Ledger and Parcel payloads next to the normalized value, and races both backends live.
 - Provider-specific code lives only in `src/adapters/ledger` and `src/adapters/parcel`.
 
-![Both backends fail a stock race in different ways and show the same message](images/stock-duel-v1.png)
+![Both backends fail a stock race in different ways and show the same message](images/stock-duel-v2.png)
 
 ## Limits
 
