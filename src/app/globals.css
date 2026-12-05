@@ -32,6 +32,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
+    --brass: #ec4899;
+    --brass-2: #f9a8d4;
+    --brass-ink: #f472b6;
     --panel: #0f0d11;
     --paper: #16131a;
     --card: #1c1820;
@@ -607,11 +610,11 @@ button {
   border-radius: 999px;
 }
 .flag-sale {
-  background: var(--parcel);
+  background: var(--brass);
   color: #fff;
 }
 .flag-out {
-  background: var(--walnut);
+  background: var(--ink);
   color: var(--panel);
 }
 .product-card-body {
@@ -635,7 +638,7 @@ button {
   font-weight: 700;
 }
 .price-now.on-sale {
-  color: var(--parcel);
+  color: var(--brass-ink);
 }
 .price-was {
   color: var(--muted);
