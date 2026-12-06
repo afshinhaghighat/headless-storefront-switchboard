@@ -10,6 +10,7 @@ import { ErrorNotice } from "./ErrorNotice";
 import { Price } from "./Price";
 import { StockBadge } from "./StockBadge";
 import { colorFor, swatch } from "./swatches";
+import { ArrowLeft, ArrowRight, Minus, Plus } from "lucide-react";
 
 type Selection = Record<string, string>;
 
@@ -69,7 +70,7 @@ export function ProductView({ handle }: { handle: string }) {
       <div className="page-narrow">
         <ErrorNotice error={product.error} onRetry={product.refetch} />
         <Link href="/" className="btn-link">
-          ← Back to the shop
+          <ArrowLeft size={16} aria-hidden /> Back to the shop
         </Link>
       </div>
     );
@@ -113,7 +114,7 @@ export function ProductView({ handle }: { handle: string }) {
       </div>
       <div className="product-info">
         <Link href="/" className="crumb">
-          ← All goods
+          <ArrowLeft size={14} aria-hidden /> All goods
         </Link>
         <span className="product-vendor">{data.vendor}</span>
         <h1 className="product-title" data-testid="product-title">
@@ -165,11 +166,11 @@ export function ProductView({ handle }: { handle: string }) {
         <div className="buy-row">
           <div className="stepper" aria-label="Quantity">
             <button type="button" onClick={() => setQuantity((q) => Math.max(1, q - 1))} aria-label="Decrease quantity" disabled={quantity <= 1}>
-              −
+              <Minus size={16} aria-hidden />
             </button>
             <output data-testid="qty">{quantity}</output>
             <button type="button" onClick={() => setQuantity((q) => Math.min(10, q + 1))} aria-label="Increase quantity" disabled={quantity >= 10}>
-              +
+              <Plus size={16} aria-hidden />
             </button>
           </div>
           <button
@@ -197,7 +198,9 @@ export function ProductView({ handle }: { handle: string }) {
         {added && !cartFailure && (
           <div className="toast" role="status" data-testid="added">
             <span>Added to your {info.label} cart.</span>
-            <Link href="/cart/">View cart →</Link>
+            <Link href="/cart/">
+              View cart <ArrowRight size={15} aria-hidden />
+            </Link>
           </div>
         )}
 

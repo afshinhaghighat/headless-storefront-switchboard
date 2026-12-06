@@ -7,6 +7,7 @@ import { useCommerce } from "../query/provider-context";
 import { Artwork } from "./Artwork";
 import { ErrorNotice } from "./ErrorNotice";
 import { colorFor } from "./swatches";
+import { Minus, Plus } from "lucide-react";
 
 export function CartView() {
   const { info } = useCommerce();
@@ -71,7 +72,7 @@ export function CartView() {
                     disabled={Boolean(cart.pending)}
                     data-testid="line-decrease"
                   >
-                    −
+                    <Minus size={16} aria-hidden />
                   </button>
                   <output data-testid="line-qty">{line.quantity}</output>
                   <button
@@ -81,7 +82,7 @@ export function CartView() {
                     disabled={Boolean(cart.pending) || line.quantity >= 99}
                     data-testid="line-increase"
                   >
-                    +
+                    <Plus size={16} aria-hidden />
                   </button>
                 </div>
                 <span className="cart-line-total" data-testid="line-total">
