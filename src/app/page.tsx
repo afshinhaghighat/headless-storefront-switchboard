@@ -7,6 +7,7 @@ import { Switchboard } from "../components/Switchboard";
 import { ErrorNotice } from "../components/ErrorNotice";
 import { useProducts } from "../query/hooks";
 import { useCommerce } from "../query/provider-context";
+import { ArrowRight } from "lucide-react";
 
 export default function CatalogPage() {
   const { info } = useCommerce();
@@ -40,25 +41,19 @@ export default function CatalogPage() {
             <li>
               <span>Prices</span>
               <code>{info.id === "ledger" ? '"24.00" + "USD"' : "2400 + \"usd\""}</code>
-              <span className="arrow" aria-hidden>
-                →
-              </span>
+              <ArrowRight className="arrow" size={18} strokeWidth={2.5} aria-hidden />
               <code>{`{ amount: 2400, currency: "USD" }`}</code>
             </li>
             <li>
               <span>Stock</span>
               <code>{info.id === "ledger" ? "availableForSale, quantityAvailable" : "allow_backorder, inventory_quantity"}</code>
-              <span className="arrow" aria-hidden>
-                →
-              </span>
+              <ArrowRight className="arrow" size={18} strokeWidth={2.5} aria-hidden />
               <code>in_stock · low_stock · backorder · sold_out</code>
             </li>
             <li>
               <span>Errors</span>
               <code>{info.id === "ledger" ? "200 + userErrors[NOT_ENOUGH_STOCK]" : "409 insufficient_inventory"}</code>
-              <span className="arrow" aria-hidden>
-                →
-              </span>
+              <ArrowRight className="arrow" size={18} strokeWidth={2.5} aria-hidden />
               <code>stock_conflict (retryable)</code>
             </li>
           </ul>

@@ -215,6 +215,9 @@ button {
   width: 100%;
 }
 .btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   background: none;
   border: 0;
   padding: 0;
@@ -559,8 +562,11 @@ button {
   padding: 0;
 }
 .arrow {
+  flex: none;
   color: var(--brass);
-  font-weight: 700;
+}
+.inline-icon {
+  vertical-align: -2px;
 }
 
 /* ───────────────────────── Catalog ───────────────────────── */
@@ -728,6 +734,9 @@ button {
   }
 }
 .crumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-size: 0.9rem;
   color: var(--muted);
   text-decoration: none;
@@ -861,6 +870,8 @@ button {
   height: 46px;
 }
 .stepper button {
+  display: inline-grid;
+  place-items: center;
   width: 42px;
   height: 100%;
   border: 0;
@@ -891,6 +902,9 @@ button {
   animation: rise 0.3s ease;
 }
 .toast a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-weight: 700;
 }
 .spec {

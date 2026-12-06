@@ -9,6 +9,7 @@ import { ledgerQueries } from "../adapters/ledger/queries";
 import { seedCatalog } from "../fixtures/seed";
 import { StockBadge } from "./StockBadge";
 import { Price } from "./Price";
+import { Check } from "lucide-react";
 
 async function rawLedger(handle: string) {
   const res = await fetch(LEDGER_ENDPOINT, {
@@ -181,7 +182,13 @@ export function StockDuel() {
                   <p data-testid="duel-detail">{copy.detail}</p>
                   <p className="muted small">
                     <code>{result.error!.kind}</code> · retryable: <code>{String(result.error!.retryable)}</code> · retry{" "}
-                    {result.retried ? "succeeded ✓" : "failed"}
+                    {result.retried ? (
+                      <>
+                        succeeded <Check size={13} strokeWidth={3} aria-hidden className="inline-icon" />
+                      </>
+                    ) : (
+                      "failed"
+                    )}
                   </p>
                   <p className="muted small">
                     Provider said: <q>{result.error!.message}</q>
