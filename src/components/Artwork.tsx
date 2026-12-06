@@ -19,8 +19,8 @@ export function Artwork({ kind, color, pattern, className, title }: ArtworkProps
     <svg viewBox="0 0 200 200" className={className} style={style} role="img" aria-label={title ?? kind}>
       <defs>
         <radialGradient id={`floor-${kind}`} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="rgba(46,29,20,.22)" />
-          <stop offset="100%" stopColor="rgba(46,29,20,0)" />
+          <stop offset="0%" stopColor="rgba(17,17,17,.18)" />
+          <stop offset="100%" stopColor="rgba(17,17,17,0)" />
         </radialGradient>
       </defs>
       <ellipse cx="100" cy="172" rx="70" ry="10" fill={`url(#floor-${kind})`} />
@@ -53,13 +53,13 @@ export function Artwork({ kind, color, pattern, className, title }: ArtworkProps
       )}
       {kind === "tote" && (
         <g>
-          <path d="M74 74c0-30 52-30 52 0" fill="none" stroke="#6b4429" strokeWidth="8" strokeLinecap="round" />
+          <path d="M74 74c0-30 52-30 52 0" fill="none" stroke="#2a2a2e" strokeWidth="8" strokeLinecap="round" />
           <path d="M46 72h108l-8 92H54z" fill="var(--art)" />
           <path d="M46 72h108l-1 12H47z" fill="rgba(0,0,0,.12)" />
           <path d="M60 96l-2 56M140 96l2 56" stroke="rgba(255,255,255,.22)" strokeWidth="3" />
-          <rect x="70" y="72" width="10" height="26" rx="3" fill="#6b4429" />
-          <rect x="120" y="72" width="10" height="26" rx="3" fill="#6b4429" />
-          <circle cx="100" cy="92" r="6" fill="#c3913f" stroke="#8a6427" strokeWidth="2" />
+          <rect x="70" y="72" width="10" height="26" rx="3" fill="#2a2a2e" />
+          <rect x="120" y="72" width="10" height="26" rx="3" fill="#2a2a2e" />
+          <circle cx="100" cy="92" r="6" fill="#db2777" stroke="#9d174d" strokeWidth="2" />
         </g>
       )}
       {kind === "notebook" && (
@@ -71,16 +71,16 @@ export function Artwork({ kind, color, pattern, className, title }: ArtworkProps
               <rect x="4" y="0" width="3" height="118" fill="rgba(0,0,0,.15)" />
               {i === 2 && (
                 <g>
-                  <rect x="18" y="20" width="56" height="30" rx="3" fill="#f6f0e2" />
+                  <rect x="18" y="20" width="56" height="30" rx="3" fill="#ffffff" />
                   {pattern === "Grid" &&
-                    [26, 34, 42].map((y) => <path key={y} d={`M20 ${y}h52`} stroke="#b8a888" strokeWidth="1" />)}
+                    [26, 34, 42].map((y) => <path key={y} d={`M20 ${y}h52`} stroke="#c4c4cc" strokeWidth="1" />)}
                   {pattern === "Grid" &&
-                    [28, 38, 48, 58, 68].map((x) => <path key={x} d={`M${x} 22v26`} stroke="#b8a888" strokeWidth="1" />)}
+                    [28, 38, 48, 58, 68].map((x) => <path key={x} d={`M${x} 22v26`} stroke="#c4c4cc" strokeWidth="1" />)}
                   {pattern === "Lined" &&
-                    [28, 35, 42].map((y) => <path key={y} d={`M22 ${y}h48`} stroke="#b8a888" strokeWidth="1.5" />)}
+                    [28, 35, 42].map((y) => <path key={y} d={`M22 ${y}h48`} stroke="#c4c4cc" strokeWidth="1.5" />)}
                   {(pattern === "Dot" || !pattern) &&
                     [26, 34, 42].flatMap((y) =>
-                      [26, 36, 46, 56, 66].map((x) => <circle key={`${x}-${y}`} cx={x} cy={y} r="1.4" fill="#a8977a" />),
+                      [26, 36, 46, 56, 66].map((x) => <circle key={`${x}-${y}`} cx={x} cy={y} r="1.4" fill="#a1a1aa" />),
                     )}
                 </g>
               )}
@@ -97,7 +97,7 @@ export function Artwork({ kind, color, pattern, className, title }: ArtworkProps
           <path d="M80 72l10 52M100 72v52M120 72l-10 52" stroke="rgba(0,0,0,.12)" strokeWidth="3" />
           <path d="M156 66c18 2 18 26 -4 30" fill="none" stroke="var(--art)" strokeWidth="9" strokeLinecap="round" />
           <path d="M156 66c18 2 18 26 -4 30" fill="none" stroke="rgba(0,0,0,.1)" strokeWidth="9" strokeLinecap="round" />
-          {color === "#e9e1d0" &&
+          {color === "#ecebe8" &&
             [
               [60, 66],
               [90, 90],
@@ -105,12 +105,12 @@ export function Artwork({ kind, color, pattern, className, title }: ArtworkProps
               [104, 110],
               [76, 104],
               [136, 80],
-            ].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="2.2" fill="#6b5a48" />)}
+            ].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="2.2" fill="#52525b" />)}
         </g>
       )}
       {kind === "apron" && (
         <g>
-          <path d="M78 34l-30 46M122 34l30 46" stroke="#6b4429" strokeWidth="5" strokeLinecap="round" />
+          <path d="M78 34l-30 46M122 34l30 46" stroke="#2a2a2e" strokeWidth="5" strokeLinecap="round" />
           <path d="M76 34h48v34l26 12v80c0 6-4 10-10 10H60c-6 0-10-4-10-10V80l26-12z" fill="var(--art)" />
           <path d="M76 34h48v8H76z" fill="rgba(0,0,0,.1)" />
           <rect x="72" y="104" width="56" height="34" rx="4" fill="rgba(0,0,0,.1)" />
