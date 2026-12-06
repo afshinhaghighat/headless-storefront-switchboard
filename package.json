@@ -26,7 +26,10 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "msw:init": "msw init public --save",
-    "test:all": "npm run typecheck && npm test && npm run build && npm run test:e2e"
+    "test:all": "npm run typecheck && npm test && npm run build && npm run test:e2e",
+    "changeset": "changeset",
+    "version-packages": "node scripts/version.mjs",
+    "release": "node scripts/release.mjs"
   },
   "dependencies": {
     "msw": "^3.0.8",
@@ -36,6 +39,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
