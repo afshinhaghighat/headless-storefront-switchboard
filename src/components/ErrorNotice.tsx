@@ -1,6 +1,7 @@
 "use client";
 
 import { describeError, type CommerceError } from "../commerce";
+import { CircleAlert, RotateCw } from "lucide-react";
 
 export function ErrorNotice({
   error,
@@ -17,7 +18,7 @@ export function ErrorNotice({
   return (
     <div className={`notice notice-${error.retryable ? "retry" : "fatal"}`} role="alert" data-testid="cart-error" data-kind={error.kind}>
       <div className="notice-icon" aria-hidden>
-        {error.retryable ? "↻" : "!"}
+        {error.retryable ? <RotateCw size={16} strokeWidth={2.5} /> : <CircleAlert size={16} strokeWidth={2.5} />}
       </div>
       <div className="notice-body">
         <strong data-testid="cart-error-title">{title}</strong>

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { SHOP_NAME } from "../fixtures/seed";
 import { useCart } from "../query/hooks";
 import { Switchboard } from "./Switchboard";
+import { ShoppingBag } from "lucide-react";
 
 const nav = [
   { href: "/", label: "Shop" },
@@ -41,10 +42,7 @@ export function SiteHeader() {
         </nav>
         <Switchboard compact />
         <Link href="/cart/" className="cart-link" data-testid="cart-link">
-          <svg viewBox="0 0 24 24" aria-hidden>
-            <path d="M5 8h14l-1.4 10.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z" fill="none" stroke="currentColor" strokeWidth="1.8" />
-            <path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" strokeWidth="1.8" />
-          </svg>
+          <ShoppingBag aria-hidden strokeWidth={1.8} />
           <span className="sr-only">Cart, </span>
           <span className="cart-count" data-testid="cart-count">
             {count}
