@@ -169,6 +169,10 @@ Read more in the **[contract reference](docs/contract.md)**: the provider interf
 
 The reusable part here is the pattern (contract, translators, shared contract suite, fixture flags), not a library you'd install. Copy `src/commerce` and `src/adapters/shared.ts` as a starting point.
 
+## Changelog and versions
+
+Every merged change is logged in [CHANGELOG.md](CHANGELOG.md), and each version is tagged with a [GitHub release](https://github.com/afshinhaghighat/headless-storefront-switchboard/releases). Fixes are patch releases and new features are minor releases; while the version is 0.x, a breaking change is a minor release marked **Breaking:** in the changelog. Each pull request adds a changeset (`npx changeset`); see [RELEASING.md](RELEASING.md).
+
 ## License
 
 [MIT](LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
