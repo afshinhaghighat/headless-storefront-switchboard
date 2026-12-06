@@ -8,7 +8,8 @@ export function SiteFooter() {
         </p>
         <p>
           Built by <a href="https://afshin.dev">Afshin Haghighatnia</a> ·{" "}
-          <a href="https://github.com/afshinhaghighat/headless-storefront-switchboard">Source on GitHub</a> · MIT
+          <a href="https://github.com/afshinhaghighat/headless-storefront-switchboard">Source on GitHub</a> · MIT ·
+          Icons by <a href="https://lucide.dev">Lucide</a>
         </p>
       </div>
     </footer>
