@@ -1,6 +1,6 @@
 {
   "name": "headless-storefront-switchboard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "One storefront UI, two interchangeable commerce backends. A provider-neutral commerce contract with Zod-validated adapters, MSW fixtures and a Playwright suite that runs the same shopping flow against both.",
   "license": "MIT",
